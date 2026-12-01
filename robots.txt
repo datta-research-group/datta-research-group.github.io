@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /old-site-redirect.html
+
+Sitemap: https://datta-research-group.github.io/sitemap.xml
