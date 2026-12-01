@@ -168,11 +168,9 @@
   .pub-note { color: var(--ink-3); font-size: 0.92rem; margin: 0; grid-column: 2; }
   .pub-toc { display: flex; gap: 6px 20px; flex-wrap: wrap; font-size: 0.95rem; margin: 20px 0 8px; }
 
-  .sponsors { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-  .sponsors a { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 120px; padding: 18px; border: 1px solid var(--rule); border-radius: 8px; background: #FFFFFF; color: #14213D; text-decoration: none; text-align: center; font-size: 0.95rem; font-weight: 500; line-height: 1.3; }
-  .sponsors a:hover { border-color: var(--signal); color: #0B7A75; }
-  .sponsors img { max-height: 56px; max-width: 100%; object-fit: contain; }
-  .sponsors .has-logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .sponsors { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .sponsors li { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 120px; padding: 18px; border: 1px solid var(--rule); border-radius: 8px; background: #FFFFFF; color: #14213D; text-decoration: none; text-align: center; font-size: 0.95rem; font-weight: 500; line-height: 1.3; }
+  .sponsors img { max-height: 80px; max-width: 100%; height: auto; object-fit: contain; }
   .svc { list-style: none; padding: 0; margin: 0; }
   .svc li { padding: 9px 0; border-top: 1px solid var(--rule); font-size: 0.97rem; }
   .svc li:last-child { border-bottom: 1px solid var(--rule); }
@@ -199,7 +197,6 @@
     .alumni { columns: 1; }
     .pub-year { grid-template-columns: 1fr; gap: 10px; }
     .two { grid-template-columns: 1fr; gap: 28px; }
-    .sponsors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     section { padding: 52px 0; }
   }
   @media (max-width: 520px) {
@@ -322,13 +319,13 @@
         <p>We are grateful to the sponsors whose support makes our research possible.</p>
       </div>
       <ul class="sponsors">
-        <li><a href="https://www.nsf.gov/"><img src="images/sponsors/nsf.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>National Science Foundation</span></a></li>
-        <li><a href="https://www.onr.navy.mil/"><img src="images/sponsors/onr.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>Office of Naval Research</span></a></li>
-        <li><a href="https://www.afrl.af.mil/"><img src="images/sponsors/afrl.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>Air Force Research Laboratory</span></a></li>
-        <li><a href="https://www.research.va.gov/"><img src="images/sponsors/va.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>U.S. Department of Veterans Affairs, Advanced Platform Technology Center</span></a></li>
-        <li><a href="https://nairrpilot.org/"><img src="images/sponsors/nairr.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>NAIRR Pilot</span></a></li>
-        <li><a href="https://www.amd.com/"><img src="images/sponsors/amd.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>AMD University Program</span></a></li>
-        <li><a href="https://case.edu/"><img src="images/sponsors/cwru.png" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><span>Case Western Reserve University</span></a></li>
+        <li><img src="images/sponsors/nsf.png" alt="National Science Foundation" title="National Science Foundation"></li>
+        <li><img src="images/sponsors/onr.png" alt="Office of Naval Research" title="Office of Naval Research"></li>
+        <li><img src="images/sponsors/afrl.png" alt="Air Force Research Laboratory" title="Air Force Research Laboratory"></li>
+        <li><img src="images/sponsors/va.png" alt="U.S. Department of Veterans Affairs, Advanced Platform Technology Center" title="U.S. Department of Veterans Affairs, Advanced Platform Technology Center"></li>
+        <li><img src="images/sponsors/nairr.svg" alt="NAIRR Pilot" title="NAIRR Pilot"></li>
+        <li><img src="images/sponsors/amd.png" alt="AMD University Program" title="AMD University Program"></li>
+        <li><img src="images/sponsors/cwru.png" alt="Case Western Reserve University" title="Case Western Reserve University"></li>
       </ul>
     </div>
   </section>
@@ -345,18 +342,18 @@
         <li><span class="k">November 2026</span><div>BRIDGE-EEG, with Chengwei Zhou and Haotian Yu, is accepted to the IEEE Journal of Biomedical and Health Informatics.</div></li>
         <li><span class="k">October 2026</span><div>Prof. Datta speaks at Google’s Paradigms of Intelligence team on long-context sequence modeling, ultra-low-latency spiking networks, and neuromorphic computing.</div></li>
         <li><span class="k">October 2026</span><div>REGAIN, the group’s NSF VINES project on resilient and energy-efficient generative AI for secure hospital robotics, starts, with Prof. Datta as lead PI.</div></li>
-        <li><span class="k">September 2026</span><div>Two papers accepted at ASP-DAC 2027: NVM-in-Cache (Xuming Chen), which repurposes commodity SRAM cache into an analog processing-in-memory engine, and a time-encoded analog photonic interposer (Xuming Chen and Chengwei Zhou), both with Akhilesh Jaiswal’s group.</div></li>
+        <li><span class="k">September 2026</span><div>Two papers accepted at ASP-DAC 2027: NVM-in-Cache (Xuming Chen), which repurposes commodity SRAM cache into an analog processing-in-memory engine, and a time-encoded analog photonic interposer (Xuming Chen and Chengwei Zhou), both with Prof. Akhilesh Jaiswal’s group.</div></li>
         <li><span class="k">August 2026</span><div>Invited talks at Carnegie Mellon and Rice on near-sensor computing and model–hardware co-design.</div></li>
         <li><span class="k">August 2026</span><div>The NAIRR Pilot funds the group’s work on factorized one-step video generation for on-device and streaming AI.</div></li>
         <li><span class="k">July 2026</span><div>Prof. Datta leads special sessions on in- and near-sensor computing at DAC 2026 and ISVLSI 2026.</div></li>
         <li><span class="k">May 2026</span><div>RT-NeuS, led by undergraduate Shawn Liang, is accepted as an oral at the International Conference on Neuro-Symbolic Systems.</div></li>
-        <li><span class="k">May 2026</span><div>The VA Advanced Platform Technology Center funds closed-loop agentic AI for blood-pressure regulation in veterans with spinal cord injury, with Steve Majerus.</div></li>
+        <li><span class="k">May 2026</span><div>The VA Advanced Platform Technology Center funds closed-loop agentic AI for blood-pressure regulation in veterans with spinal cord injury, with Prof. Steve Majerus.</div></li>
         <li><span class="k">May 2026</span><div>Prof. Datta gives an IEEE Signal Processing Society webinar on near-sensor computing and model–hardware co-design for energy-efficient machine vision and generative AI.</div></li>
         <li><span class="k">April 2026</span><div>SpikeCLR (Chengwei Zhou), the first fully self-supervised spiking network to reach 70% top-1 on ImageNet-1K, is accepted at ICML 2026.</div></li>
         <li><span class="k">April 2026</span><div>Chengwei Zhou and Xuming Chen are named DAC 2026 Young Fellows.</div></li>
-        <li><span class="k">February 2026</span><div>Two papers accepted at DAC 2026: Light-Bound Transformers (Xuming Chen) and in-memory ADC-based nonlinear activation quantization, with Arindam Basu’s group.</div></li>
+        <li><span class="k">February 2026</span><div>Two papers accepted at DAC 2026: Light-Bound Transformers (Xuming Chen) and in-memory ADC-based nonlinear activation quantization, with Prof. Arindam Basu’s group.</div></li>
         <li><span class="k">January 2026</span><div>AMD’s University Program supports the group’s work on non-deep vision transformers with time on its AI and HPC cluster.</div></li>
-        <li><span class="k">December 2025</span><div>The ONR funds a project on bio-inspired, crab-like robots led by Kathryn Daltorio, with the group contributing neuromorphic, biologically inspired AI as Co-PI.</div></li>
+        <li><span class="k">December 2025</span><div>The ONR funds a project on bio-inspired, crab-like robots led by Prof. Kathryn Daltorio, with the group contributing neuromorphic, biologically inspired AI as Co-PI.</div></li>
         <li><span class="k">Fall 2025</span><div>Prof. Datta launches ECSE 397/600, Efficient Deep Learning. A student described it as “one of the most inspirational classes that they have taken at Case.”</div></li>
         <li><span class="k">2025</span><div>Opto-ViT appears at ICCAD, UnaryEdge at BioCAS, LAWCAT at Findings of EMNLP, and “When SNN Meets ANN” and ReDistill in TMLR. In its first year the group publishes 11 conference and 3 journal papers.</div></li>
         <li><span class="k">January 2025</span><div>Prof. Datta joins the ECSE department at Case Western Reserve University and starts the group.</div></li>
