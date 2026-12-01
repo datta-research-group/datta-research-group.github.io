@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publications — Datta Research Group</title>
+<meta name="description" content="Papers from the Datta Research Group at Case Western Reserve University since 2025, plus selected earlier work by Prof. Gourav Datta.">
+<link rel="canonical" href="https://datta-research-group.github.io/publications.html">
+<meta property="og:title" content="Publications — Datta Research Group">
+<meta property="og:description" content="Papers from the Datta Research Group at Case Western Reserve University since 2025, plus selected earlier work by Prof. Gourav Datta.">
+<meta property="og:url" content="https://datta-research-group.github.io/publications.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23003071'/%3E%3Cpath d='M9 8h7a8 8 0 0 1 0 16H9z' fill='none' stroke='%2345C3BE' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #F7F8F6; --surface: #FFFFFF;
+    --ink: #14213D; --ink-2: #4A5568; --ink-3: #7B8798;
+    --rule: #D9DEE5; --rule-strong: #B9C2CE;
+    --case-blue: #003071; --link: #003071;
+    --signal: #0B7A75; --signal-soft: #E3F2F1;
+    --spike: #0B7A75; --spike-dim: #9CC9C6;
+    --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --paper: #0F1624; --surface: #172033;
+      --ink: #E8ECF3; --ink-2: #B3BCCB; --ink-3: #8A95A8;
+      --rule: #2A3650; --rule-strong: #3B4A68;
+      --case-blue: #9DB8F0; --link: #9DB8F0;
+      --signal: #45C3BE; --signal-soft: #15302F;
+      --spike: #45C3BE; --spike-dim: #2C5F5C;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --paper: #0F1624; --surface: #172033;
+    --ink: #E8ECF3; --ink-2: #B3BCCB; --ink-3: #8A95A8;
+    --rule: #2A3650; --rule-strong: #3B4A68;
+    --case-blue: #9DB8F0; --link: #9DB8F0;
+    --signal: #45C3BE; --signal-soft: #15302F;
+    --spike: #45C3BE; --spike-dim: #2C5F5C;
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(72px + env(safe-area-inset-top, 0px)); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--paper); z-index: 10; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--signal); }
+  :focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; border-radius: 2px; }
+  img { max-width: 100%; }
+  p { margin: 0 0 1em; }
+  ul { margin: 0; padding-left: 1.2em; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  .site-head { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+  .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 64px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .brand { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+  .brand .mark { width: 24px; height: 24px; border-radius: 6px; background: var(--case-blue); position: relative; flex: none; }
+  .brand .mark::after { content: ""; position: absolute; left: 7px; top: 6px; width: 7px; height: 12px; border: 2.5px solid var(--spike); border-left: none; border-radius: 0 7px 7px 0; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand .mark { background: #1E3A75; } }
+  :root[data-theme="dark"] .brand .mark { background: #1E3A75; }
+  .brand .sub { font-family: var(--sans); font-weight: 400; font-size: 0.85rem; color: var(--ink-3); }
+  nav.primary { display: flex; gap: 4px 22px; flex-wrap: wrap; }
+  nav.primary a { color: var(--ink-2); text-decoration: none; font-size: 0.95rem; font-weight: 500; padding: 6px 0; border-bottom: 2px solid transparent; }
+  nav.primary a:hover { color: var(--signal); }
+  nav.primary a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--signal); }
+
+  .hero { padding: 72px 0 56px; }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero h1 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.02em; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.02; margin: 0 0 18px; }
+  .hero .lede { font-family: var(--serif); font-size: clamp(1.25rem, 2.2vw, 1.55rem); line-height: 1.35; margin: 0 0 20px; max-width: 30ch; }
+  .hero .desc { color: var(--ink-2); max-width: 58ch; margin-bottom: 22px; }
+  .hero .dept { color: var(--ink-3); font-size: 0.95rem; margin-bottom: 28px; }
+  .hero .dept a { color: inherit; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 11px 18px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.95rem; border: 1px solid var(--case-blue); color: var(--case-blue); background: transparent; }
+  .btn.solid { background: var(--case-blue); color: #fff; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.solid { color: #0F1624; } }
+  :root[data-theme="dark"] .btn.solid { color: #0F1624; }
+  .btn:hover { border-color: var(--signal); color: var(--signal); }
+  .btn.solid:hover { background: var(--signal); border-color: var(--signal); color: #fff; }
+
+  .raster { width: 100%; height: auto; display: block; }
+  .raster .tick { stroke: var(--spike); stroke-width: 2; stroke-linecap: round; }
+  .raster .tick.dim { stroke: var(--spike-dim); stroke-width: 1.6; }
+  .raster .window { fill: var(--signal-soft); }
+  .raster .axis { stroke: var(--rule-strong); stroke-width: 1; }
+  .raster .lab { font-family: var(--sans); font-size: 11px; fill: var(--ink-3); }
+  .raster-caption { color: var(--ink-3); font-size: 0.85rem; margin: 10px 0 0; max-width: 46ch; }
+  @media (prefers-reduced-motion: no-preference) {
+    .raster.reveal .tick { opacity: 0; animation: tick-in 0.5s ease-out forwards; }
+    @keyframes tick-in { to { opacity: 1; } }
+  }
+
+  section { padding: 72px 0; border-top: 1px solid var(--rule); }
+  .page-head { padding: 64px 0 8px; }
+  .page-head h1 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.02em; font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.05; margin: 0 0 14px; }
+  .page-head p { color: var(--ink-2); max-width: 64ch; margin: 0; }
+  .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px 48px; margin-bottom: 40px; align-items: start; }
+  .sec-head h2 { font-family: var(--serif); font-weight: 500; font-size: 2rem; line-height: 1.1; letter-spacing: -0.015em; margin: 0; }
+  .sec-head p { color: var(--ink-2); margin: 4px 0 0; max-width: 62ch; }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 1.12rem; margin: 0 0 8px; }
+
+  .pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 56px; }
+  .pillar .rep { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); margin: 20px 0 0; }
+  .pillar { border-top: 2px solid var(--signal); padding-top: 18px; }
+  .pillar h3 { font-family: var(--serif); font-weight: 500; font-size: 1.45rem; margin-bottom: 10px; }
+  .pillar p { color: var(--ink-2); font-size: 0.98rem; }
+  .pillar ul { list-style: none; padding: 0; margin-top: 6px; }
+  .pillar li { padding: 8px 0; border-top: 1px solid var(--rule); font-size: 0.95rem; }
+  .pillar li a { color: var(--ink); text-decoration: none; }
+  .pillar li a:hover { color: var(--signal); text-decoration: underline; }
+  .pillar li .v { color: var(--ink-3); }
+
+  .rows { list-style: none; padding: 0; margin: 0; max-width: 900px; }
+  .rows li { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--rule); }
+  .rows li:last-child { border-bottom: 1px solid var(--rule); }
+  .rows .k { color: var(--ink-3); font-size: 0.92rem; padding-top: 2px; }
+  .rows .role { color: var(--ink-3); font-size: 0.92rem; }
+  .rows b { font-weight: 500; }
+
+  .pi { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
+  .pi .photo { width: 240px; aspect-ratio: 1 / 1; border-radius: 8px; overflow: hidden; background: var(--signal-soft); position: relative; }
+  .pi .photo img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; }
+  .pi .photo .initials { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--serif); font-size: 4rem; color: var(--case-blue); }
+  .pi h2 { font-family: var(--serif); font-weight: 500; font-size: 1.9rem; margin: 0 0 2px; letter-spacing: -0.01em; }
+  .role { color: var(--ink-3); font-size: 0.95rem; margin-bottom: 14px; }
+  .links { display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 0.92rem; margin-top: 6px; }
+  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--rule); }
+  .facts h3 { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; }
+  .facts ul { list-style: none; padding: 0; }
+  .facts li { font-size: 0.95rem; color: var(--ink-2); padding: 6px 0; border-top: 1px solid var(--rule); }
+  .facts li .y { color: var(--ink-3); }
+  .group-label { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; margin: 0 0 24px; }
+  .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 48px; }
+  .person { display: grid; grid-template-columns: 112px 1fr; gap: 22px; align-items: start; }
+  .avatar { width: 112px; height: 112px; border-radius: 50%; overflow: hidden; background: var(--signal-soft); position: relative; flex: none; }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; }
+  .avatar .initials { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--serif); font-size: 1.9rem; color: var(--case-blue); }
+  .person h3 { margin-bottom: 0; font-size: 1.2rem; }
+  .person .role { margin-bottom: 8px; }
+  .person p { color: var(--ink-2); font-size: 0.96rem; margin-bottom: 4px; }
+  .alumni { columns: 2; column-gap: 48px; list-style: none; padding: 0; }
+  .alumni li { break-inside: avoid; padding: 8px 0; border-top: 1px solid var(--rule); font-size: 0.95rem; }
+  .alumni .n { color: var(--ink-3); }
+
+  .pub-year { display: grid; grid-template-columns: 150px 1fr; gap: 16px 32px; padding: 28px 0; border-top: 1px solid var(--rule); }
+  .pub-year h2 { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; margin: -4px 0 0; line-height: 1.2; }
+  .pubs { list-style: none; padding: 0; margin: 0; }
+  .pubs li { padding: 0 0 18px; }
+  .pubs .t { font-weight: 500; }
+  .pubs .t a { color: var(--ink); text-decoration: none; }
+  .pubs .t a:hover { color: var(--signal); text-decoration: underline; }
+  .pubs .a { color: var(--ink-2); font-size: 0.95rem; }
+  .pubs .a b { font-weight: 600; color: var(--ink); }
+  .pubs .v { color: var(--ink-3); font-size: 0.92rem; }
+  .pubs .v a { color: inherit; }
+  .pub-note { color: var(--ink-3); font-size: 0.92rem; margin: 0; grid-column: 2; }
+  .pub-toc { display: flex; gap: 6px 20px; flex-wrap: wrap; font-size: 0.95rem; margin: 20px 0 8px; }
+
+  .sponsors { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .sponsors a { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 120px; padding: 18px; border: 1px solid var(--rule); border-radius: 8px; background: #FFFFFF; color: #14213D; text-decoration: none; text-align: center; font-size: 0.95rem; font-weight: 500; line-height: 1.3; }
+  .sponsors a:hover { border-color: var(--signal); color: #0B7A75; }
+  .sponsors img { max-height: 56px; max-width: 100%; object-fit: contain; }
+  .sponsors .has-logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .svc { list-style: none; padding: 0; margin: 0; }
+  .svc li { padding: 9px 0; border-top: 1px solid var(--rule); font-size: 0.97rem; }
+  .svc li:last-child { border-bottom: 1px solid var(--rule); }
+  .svc .y { color: var(--ink-3); }
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
+  .two h3 { font-family: var(--serif); font-weight: 500; font-size: 1.3rem; }
+  .two ul { color: var(--ink-2); }
+  .two li { margin-bottom: 6px; }
+  address { font-style: normal; color: var(--ink-2); }
+  .contact .links { flex-direction: column; gap: 8px; font-size: 1rem; }
+  footer { padding: 28px 0 40px; border-top: 1px solid var(--rule); color: var(--ink-3); font-size: 0.9rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: inherit; }
+
+  @media (max-width: 900px) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 36px; }
+    .hero { padding: 48px 0 40px; }
+    .sec-head { grid-template-columns: 1fr; gap: 10px; margin-bottom: 28px; }
+    .pillars { grid-template-columns: 1fr; gap: 32px; }
+    .pi { grid-template-columns: 1fr; gap: 20px; }
+    .pi .photo { width: 180px; }
+    .facts { grid-template-columns: 1fr; }
+    .people { grid-template-columns: 1fr; }
+    .alumni { columns: 1; }
+    .pub-year { grid-template-columns: 1fr; gap: 10px; }
+    .two { grid-template-columns: 1fr; gap: 28px; }
+    .sponsors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    section { padding: 52px 0; }
+  }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .rows li { grid-template-columns: 1fr; gap: 2px; }
+    .person { grid-template-columns: 72px 1fr; gap: 14px; }
+    .avatar { width: 72px; height: 72px; }
+    .avatar .initials { font-size: 1.3rem; }
+    nav.primary { gap: 2px 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Datta Research Group home">
+      <span class="mark" aria-hidden="true"></span>
+      <span>Datta Research Group <span class="sub">at CWRU</span></span>
+    </a>
+    <nav class="primary" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="index.html#research">Research</a>
+      <a href="people.html">People</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="service.html">Service</a>
+      <a href="index.html#join">Join us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap page-head">
+    <h1>Publications</h1>
+    <p>Papers from the group since it started in January 2025, plus selected earlier work by Prof. Datta. Group members are in bold. The complete list is on <a href="https://scholar.google.com/citations?hl=en&user=T1ko4ScAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> and in the <a href="files/Gourav_CV.pdf">CV</a>.</p>
+    <div class="pub-toc">
+      <a href="#review">Preprints and under review</a>
+      <a href="#y2027">2027</a>
+      <a href="#y2026">2026</a>
+      <a href="#y2025">2025</a>
+      <a href="#earlier">Selected earlier work</a>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="pub-year" id="review">
+        <h2>Preprints and under review</h2>
+        <ul class="pubs">
+          <li>
+            <div class="t">Is Depth All You Need? Rethinking ViT Capacity via Structural Re-parameterization</div>
+            <div class="a"><b>C. Zhou</b>, Y. Ni, V. Chaudhary, <b>G. Datta</b></div>
+            <div class="v">ICLR 2027, under review. Earlier version: <a href='https://arxiv.org/abs/2511.19718'>arXiv:2511.19718</a></div>
+          </li>
+          <li>
+            <div class="t">Stop Sensing, Start Inferring: Uncertainty-Driven Sparse Multimodal Perception for Wearable Health AI</div>
+            <div class="a"><b>C. Zhou</b>, Z. Jia, <b>H. Yu</b>, <b>X. Chen</b>, <b>S. Yukawa</b>, B. Lee, C. L. Pulliam, S. J. A. Majerus, M. Pedram, <b>G. Datta</b></div>
+            <div class="v">IEEE Transactions on Mobile Computing, under review. Earlier version: <a href='https://arxiv.org/abs/2604.10404'>arXiv:2604.10404</a></div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2609.13947">OASIS: Optimized Lightweight Autoencoder System for Distributed In-Sensor Computing</a></div>
+            <div class="a"><b>C. Zhou</b>, A. Masum, <b>X. Chen</b>, M. Moghadam, S. Sarkar, A. Sanyal, M. A.-A. Kaiser, M. H. Najafi, S. Aygun, <b>G. Datta</b></div>
+            <div class="v">IEEE Transactions on Emerging Topics in Computing, under review</div>
+          </li>
+          <li>
+            <div class="t">Intelligent Skipping with Reconfigurable CMOS Image Sensors for Energy-Efficient Computer Vision</div>
+            <div class="a">M. A.-A. Kaiser, S. Sarkar, <b>C. Zhou</b>, P. A. Beerel, A. R. Jaiswal, <b>G. Datta</b></div>
+            <div class="v">IEEE Transactions on Circuits and Systems for Artificial Intelligence, under review</div>
+          </li>
+          <li>
+            <div class="t">In-Pixel Computing: Architectures, Enabling Technologies, and Applications for Extreme-Edge Intelligence</div>
+            <div class="a">A. P. Jacob, A. R. Jaiswal, <b>G. Datta</b>, P. A. Beerel</div>
+            <div class="v">Proceedings of the IEEE, under review</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2611.26478">SHUSH: Emission-Aware Reward Design for Proactive Video Assistants</a></div>
+            <div class="a"><b>S. Liang</b>, S. Homsi, <b>G. Datta</b></div>
+            <div class="v">ICASSP 2027, under review. arXiv:2611.26478</div>
+          </li>
+          <li>
+            <div class="t">PixelFAR: Efficient Few-Step Video Generation in Pixel Space</div>
+            <div class="a"><b>F. Chen</b>, <b>G. Datta</b></div>
+            <div class="v">ICASSP 2027, under review</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2611.28605">APUF-SNG: A Low-Cost Arbiter-PUF Stochastic Number Generator with Tunable Output Probability</a></div>
+            <div class="a">S. Williams, M. Moghadam, M. H. Najafi, S. Aygun, A. Roohi, <b>G. Datta</b></div>
+            <div class="v">arXiv:2611.28605</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2610.19408">ForkGRPO: Efficient Exploration and Fine-Grained Credit Assignment for Diffusion Language Models</a></div>
+            <div class="a">Z. Jia, <b>C. Zhou</b>, <b>G. Datta</b>, M. Pedram</div>
+            <div class="v">arXiv:2610.19408</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2602.24111">Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification</a></div>
+            <div class="a">V. Singh, D. Ganguly, <b>H. Yu</b>, <b>C. Zhou</b>, P. Singh, B. Lee, V. Chaudhary, <b>G. Datta</b></div>
+            <div class="v">arXiv:2602.24111</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year" id="y2027">
+        <h2>2027</h2>
+        <ul class="pubs">
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2611.26657">BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill</a></div>
+            <div class="a"><b>F. Chen</b>, <b>X. Chen</b>, S. Kuppannagari, <b>G. Datta</b></div>
+            <div class="v">Design, Automation and Test in Europe (DATE) 2027</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2611.23619">EEG2MCU: Sensing-to-Execution Co-Design for Wearable EEG Inference</a></div>
+            <div class="a"><b>S. Yukawa</b>, M. Roychowdhury, A. Sanyal, <b>C. Zhou</b>, S. Sen, <b>G. Datta</b></div>
+            <div class="v">Design, Automation and Test in Europe (DATE) 2027</div>
+          </li>
+          <li>
+            <div class="t">NVM-in-Cache: Repurposing Commodity 6T SRAM Cache into NVM Analog Processing-in-Memory Engine using a Novel Compute-on-Powerline Scheme</div>
+            <div class="a">S. Chakraborty, A. Singh, <b>X. Chen</b>, <b>G. Datta</b>, A. Jaiswal</div>
+            <div class="v">Asia and South Pacific Design Automation Conference (ASP-DAC) 2027</div>
+          </li>
+          <li>
+            <div class="t">A Time-Encoded Analog Photonic Interposer for Energy-Efficient Integration of Analog Vision Sensors and Analog Accelerators</div>
+            <div class="a">S. Chakraborty, Z. Yin, <b>X. Chen</b>, <b>C. Zhou</b>, <b>G. Datta</b>, A. Jaiswal</div>
+            <div class="v">Asia and South Pacific Design Automation Conference (ASP-DAC) 2027</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year" id="y2026">
+        <h2>2026</h2>
+        <ul class="pubs">
+          <li>
+            <div class="t">Opto-ViT-v2: Noise-Resilient On-Chip Fine-Tuning for Photonic Near-Sensor Vision Transformer Accelerators</div>
+            <div class="a"><b>X. Chen</b>, D. Najafi, M. Morsali, <b>C. Zhou</b>, Z. Ghanaatianjobzari, M. Nikdast, S. Angizi, <b>G. Datta</b></div>
+            <div class="v">ACM/IEEE International Conference on Computer-Aided Design (ICCAD) 2026</div>
+          </li>
+          <li>
+            <div class="t">FrequencyFormer: A Co-Designed Sensor-to-Processor Pipeline for Frequency-Domain Vision Transformer Inference</div>
+            <div class="a"><b>C. Zhou</b>, O. Sen, <b>X. Chen</b>, R. Paramasivam, S. Angizi, S. Bhunia, B. Chatterjee, <b>G. Datta</b></div>
+            <div class="v">ACM/IEEE International Conference on Computer-Aided Design (ICCAD) 2026</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://icml.cc/virtual/2026/poster/61778">SpikeCLR: Self-Supervised Contrastive Learning for Visual Representations with Spiking Neural Networks</a></div>
+            <div class="a"><b>C. Zhou</b>, <b>G. Datta</b></div>
+            <div class="v">International Conference on Machine Learning (ICML) 2026. Preprint: <a href='https://arxiv.org/abs/2511.18542'>arXiv:2511.18542</a></div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2602.23553">RT-NeuS: Towards Real-Time Neuro-Symbolic Video Understanding via Adaptive Temporal Verification</a></div>
+            <div class="a"><b>S. Liang</b>, S. Shah, <b>C. Zhou</b>, S. P. Sharan, H. Goel, A. Sanyal, S. Chinchali, <b>G. Datta</b></div>
+            <div class="v">International Conference on Neuro-Symbolic Systems (NeuS) 2026, oral presentation</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2604.04330">Light-Bound Transformers: Hardware-Anchored Robustness for Silicon-Photonic Computer Vision Systems</a></div>
+            <div class="a"><b>X. Chen</b>, D. Najafi, <b>C. Zhou</b>, P. Mercati, A. Roohi, M. Imani, M. Nikdast, S. Angizi, <b>G. Datta</b></div>
+            <div class="v">Design Automation Conference (DAC) 2026</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2603.10540">In-Memory ADC-Based Nonlinear Activation Quantization for Efficient In-Memory Computing</a></div>
+            <div class="a">S. Dong, J. Yang, B. Zhou, H. Shang, <b>G. Datta</b>, A. Basu</div>
+            <div class="v">Design Automation Conference (DAC) 2026</div>
+          </li>
+          <li>
+            <div class="t">Invited: Streaming Intelligence at the Pixel: A Vision for Next-Generation In-Sensor Computing</div>
+            <div class="a"><b>C. Zhou</b>, <b>X. Chen</b>, S. Angizi, B. Chatterjee, S. Bhunia, <b>G. Datta</b></div>
+            <div class="v">IEEE Computer Society Annual Symposium on VLSI (ISVLSI) 2026</div>
+          </li>
+          <li>
+            <div class="t">Invited: EntroMCU: A Hardware-Algorithm Vision for Entropy-Coded LLM Inference on Microcontrollers</div>
+            <div class="a">A. Sanyal, S. P. Chinchali, <b>G. Datta</b></div>
+            <div class="v">IEEE Computer Society Annual Symposium on VLSI (ISVLSI) 2026</div>
+          </li>
+          <li>
+            <div class="t">Invited: Silicon Photonics for Edge Vision Transformers: From Efficient Inference to On-Chip Adaptation</div>
+            <div class="a">M. Morsali, <b>C. Zhou</b>, D. Najafi, <b>X. Chen</b>, Z. Ghanaatian, A. Roohi, M. Nikdast, <b>G. Datta</b>, S. Angizi</div>
+            <div class="v">IEEE Computer Society Annual Symposium on VLSI (ISVLSI) 2026</div>
+          </li>
+          <li>
+            <div class="t">OASIS: Optimized Lightweight Autoencoder System for Distributed In-Sensor Computing</div>
+            <div class="a"><b>C. Zhou</b>, S. Sarkar, Y. Li, A. Sanyal, M. A.-A. Kaiser, S. Aygun, H. Najafi, <b>G. Datta</b></div>
+            <div class="v">IEEE Computer Society Annual Symposium on VLSI (ISVLSI) 2026</div>
+          </li>
+          <li>
+            <div class="t">Shallow Enough? A Cross-Architecture Study of Ultra-Low-Depth Neural Networks for Edge Inference</div>
+            <div class="a"><b>C. Zhou</b>, <b>H. Yu</b>, <b>S. Yukawa</b>, D. Najafi, S. Angizi, <b>G. Datta</b></div>
+            <div class="v">ACM Great Lakes Symposium on VLSI (GLSVLSI) 2026</div>
+          </li>
+          <li>
+            <div class="t">PICasso: An AI-Enabled Design Framework for Autonomous Optimization of Silicon Photonic Devices</div>
+            <div class="a">D. Vungarala, D. Najafi, A. Aljoudi, Z. Ghanaatian, N. Khoshavi, <b>G. Datta</b>, A. Roohi, M. Nikdast, S. Angizi</div>
+            <div class="v">IEEE International Conference on LLM-Aided Design (LAD) 2026, long paper</div>
+          </li>
+          <li>
+            <div class="t">EntroLLM: Entropy Encoded Weight Compression for Efficient Large Language Model Inference on Edge Devices</div>
+            <div class="a">A. Sanyal, <b>G. Datta</b>, P. Mukherjee, S. P. Chinchali, M. Orshansky</div>
+            <div class="v">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2026</div>
+          </li>
+          <li>
+            <div class="t">BladderFormer: A Streaming Transformer for Real-Time Urological State Monitoring</div>
+            <div class="a"><b>C. Zhou</b>, S. Majerus, <b>G. Datta</b></div>
+            <div class="v">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2026</div>
+          </li>
+          <li>
+            <div class="t">BRIDGE-EEG: Bridging Self-Supervised Pretraining and Efficient Deployment for Cross-Dataset EEG Classification</div>
+            <div class="a">M. Roy Chowdhury, <b>C. Zhou</b>, <b>H. Yu</b>, <b>G. Datta</b>, S. Sen</div>
+            <div class="v">IEEE Journal of Biomedical and Health Informatics, 2026</div>
+          </li>
+          <li>
+            <div class="t">A Pathway to Near Tissue Computing through Processing-in-CTIA Pixels for Biomedical Applications</div>
+            <div class="a">Z. Yin, S. Chakraborty, A. Singh, <b>C. Zhou</b>, <b>G. Datta</b>, A. Jaiswal</div>
+            <div class="v">IEEE Transactions on Circuits and Systems II: Express Briefs, 2026</div>
+          </li>
+          <li>
+            <div class="t">Brain-Inspired Energy Efficient Technologies for Next-Generation Artificial Intelligence</div>
+            <div class="a">P. J. Thomas, H. J. Chiel, J. S. Coggan, <b>G. Datta</b>, J. M. Fellous, W. Nourse, et al.</div>
+            <div class="v">Biological Cybernetics, 2026</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year" id="y2025">
+        <h2>2025</h2>
+        <ul class="pubs">
+          <li>
+            <div class="t">Opto-ViT: Architecting a Near-Sensor Region of Interest-Aware Vision Transformer Accelerator with Silicon Photonics</div>
+            <div class="a">M. Morsali, <b>C. Zhou</b>, D. Najafi, S. Sarkar, P. Mercati, N. Khoshavi, P. Beerel, M. Nikdast, <b>G. Datta</b>, S. Angizi</div>
+            <div class="v">IEEE/ACM International Conference on Computer-Aided Design (ICCAD) 2025</div>
+          </li>
+          <li>
+            <div class="t">Low-Latency Neuromorphic Vision Systems: From Sparse SNNs to In-Sensor Computing and Agentic AI</div>
+            <div class="a"><b>C. Zhou</b>, <b>X. Chen</b>, <b>G. Datta</b></div>
+            <div class="v">International Conference on Intelligent Computing and Systems at the Edge (ICEdge) 2025</div>
+          </li>
+          <li>
+            <div class="t">UnaryEdge: Time-Domain In-Sensor Neural Processing for Smart Healthcare</div>
+            <div class="a"><b>C. Zhou</b>, M. Moghadam, S. Aygun, H. Najafi, <b>G. Datta</b></div>
+            <div class="v">IEEE Biomedical Circuits and Systems Conference (BioCAS) 2025</div>
+          </li>
+          <li>
+            <div class="t">GAN–BiLSTM–HDC: A Hybrid Framework for Robust and Hardware-Efficient Malware Detection</div>
+            <div class="a">E. Meyer, A. K. M. Masum, M. Moghadam, L. Kouhalvandi, <b>G. Datta</b>, S. Aygun, M. H. Najafi</div>
+            <div class="v">IEEE International Conference on Computer Design (ICCD) 2025</div>
+          </li>
+          <li>
+            <div class="t">LAWCAT: Efficient Distillation from Quadratic to Linear Attention with Convolution across Tokens for Long Context Modeling</div>
+            <div class="a">Z. Liu, S. Kundu, L. Jiang, A. Li, S. Ronanki, S. Bodapati, <b>G. Datta</b>, P. A. Beerel</div>
+            <div class="v">Findings of the Association for Computational Linguistics: EMNLP 2025</div>
+          </li>
+          <li>
+            <div class="t">Invited: A Hardware-Algorithm Vision for In-Sensor Intelligence</div>
+            <div class="a"><b>C. Zhou</b>, <b>G. Datta</b></div>
+            <div class="v">IEEE Computer Society Annual Symposium on VLSI (ISVLSI) 2025</div>
+          </li>
+          <li>
+            <div class="t">Invited: Analog vs. Digital In-Sensor Computing: A Tale of Two Paradigms</div>
+            <div class="a"><b>G. Datta</b>, <b>C. Zhou</b></div>
+            <div class="v">ACM Great Lakes Symposium on VLSI (GLSVLSI) 2025</div>
+          </li>
+          <li>
+            <div class="t">Region Masking to Accelerate Video Processing on Neuromorphic Hardware</div>
+            <div class="a">S. Sarkar, S. B. Shrestha, Y. Che, L. Campos-Macias, <b>G. Datta</b>, P. A. Beerel</div>
+            <div class="v">International Symposium on Quality Electronic Design (ISQED) 2025</div>
+          </li>
+          <li>
+            <div class="t">Dynamic SpikFormer: Low-Latency and Energy-Efficient Spiking Neural Networks with Dynamic Time Steps for Vision Transformers</div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, A. Li, P. A. Beerel</div>
+            <div class="v">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2025</div>
+          </li>
+          <li>
+            <div class="t">MaskVD: Region Masking for Efficient Video Object Detection</div>
+            <div class="a">S. Sarkar, <b>G. Datta</b>, S. Kundu, K. Zheng, C. Bhattacharyya, P. A. Beerel</div>
+            <div class="v">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2312.06900">When SNN Meets ANN: Error-Free ANN-to-SNN Conversion for Extreme Edge Efficiency</a></div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, J. Diffenderfer, B. Kailkhura, P. A. Beerel</div>
+            <div class="v">Transactions on Machine Learning Research (TMLR), 2025. Code: <a href='https://github.com/godatta/SNN_meets_ANN'>github.com/godatta/SNN_meets_ANN</a></div>
+          </li>
+          <li>
+            <div class="t"><a href="https://arxiv.org/abs/2406.03744">ReDistill: Residual Encoded Distillation for Peak Memory Reduction of CNNs</a></div>
+            <div class="a"><b>F. Chen</b>, <b>G. Datta</b>, M. A. Rafi, H. Jeon, M. Tang</div>
+            <div class="v">Transactions on Machine Learning Research (TMLR), 2025</div>
+          </li>
+          <li>
+            <div class="t">Voltage Controlled Magnetic Tunnel Junction Based ADC-less Processing-in-Pixel for Extreme Edge Intelligence</div>
+            <div class="a">M. A.-A. Kaiser, <b>G. Datta</b>, J. Athas, C. Duffee, A. P. Jacob, P. K. Amiri, P. A. Beerel, A. R. Jaiswal</div>
+            <div class="v">npj Unconventional Computing, 2025</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pub-year" id="earlier">
+        <h2>Selected earlier work</h2>
+        <ul class="pubs">
+          <li>
+            <div class="t">Can We Get the Best of Both Binary Neural Networks and Spiking Neural Networks for Efficient Computer Vision?</div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, P. A. Beerel</div>
+            <div class="v">International Conference on Learning Representations (ICLR) 2024</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://github.com/zeyuliu1037/LMUFormer">LMUFormer: Low Complexity Yet Powerful Spiking Model with Legendre Memory Units</a></div>
+            <div class="a">Z. Liu, <b>G. Datta</b>, A. Li, P. A. Beerel</div>
+            <div class="v">International Conference on Learning Representations (ICLR) 2024</div>
+          </li>
+          <li>
+            <div class="t">The Amazon Nova Family of Models: Technical Report and Model Card</div>
+            <div class="a">Amazon Artificial General Intelligence (incl. <b>G. Datta</b>)</div>
+            <div class="v">Amazon Science Technical Report, 2024</div>
+          </li>
+          <li>
+            <div class="t">Training Ultra-Low-Latency Spiking Neural Networks from Scratch</div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, P. A. Beerel</div>
+            <div class="v">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2024</div>
+          </li>
+          <li>
+            <div class="t">Self-Attentive Pooling for Efficient Deep Learning</div>
+            <div class="a"><b>F. Chen</b>, <b>G. Datta</b>, S. Kundu, P. A. Beerel</div>
+            <div class="v">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2023</div>
+          </li>
+          <li>
+            <div class="t">Enabling ISPless Low-Power Computer Vision</div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, Z. Yin, L. Sun, A. R. Jaiswal, P. A. Beerel</div>
+            <div class="v">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2023</div>
+          </li>
+          <li>
+            <div class="t">In-Sensor and Neuromorphic Computing Are All You Need for Energy Efficient Computer Vision</div>
+            <div class="a"><b>G. Datta</b>, Z. Liu, M. A.-A. Kaiser, S. Kundu, J. Mathai, Z. Yin, A. P. Jacob, A. R. Jaiswal, P. A. Beerel</div>
+            <div class="v">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2023</div>
+          </li>
+          <li>
+            <div class="t"><a href="https://www.nature.com/articles/s41598-022-17934-1">A Processing-in-Pixel-in-Memory Paradigm for Resource-Constrained TinyML Applications</a></div>
+            <div class="a"><b>G. Datta</b>, S. Kundu, Z. Yin, R. T. Lakkireddy, J. Mathai, A. P. Jacob, P. Beerel, A. Jaiswal</div>
+            <div class="v">Scientific Reports, 2022</div>
+          </li>
+          <li>
+            <div class="t">P2M-DeTrack: Processing-in-Pixel-in-Memory for Energy-Efficient and Real-Time Multi-Object Detection and Tracking</div>
+            <div class="a"><b>G. Datta</b>, S. Kundu, Z. Yin, J. Mathai, Z. Liu, Z. Wang, M. Tian, S. Lu, R. T. Lakkireddy, A. G. Schmidt, W. Abd-Almageed, A. P. Jacob, A. Jaiswal, P. Beerel</div>
+            <div class="v">IFIP/IEEE International Conference on Very Large Scale Integration (VLSI-SoC) 2022, best paper award nomination</div>
+          </li>
+          <li>
+            <div class="t">Towards Energy-Efficient Hyperspectral Image Processing Inside Camera Pixels</div>
+            <div class="a"><b>G. Datta</b>, Z. Yin, A. P. Jacob, A. R. Jaiswal, P. A. Beerel</div>
+            <div class="v">European Conference on Computer Vision (ECCV) 2022</div>
+          </li>
+          <li>
+            <div class="t">Can Deep Neural Networks Be Converted to Ultra Low-Latency Spiking Neural Networks?</div>
+            <div class="a"><b>G. Datta</b>, P. A. Beerel</div>
+            <div class="v">Design, Automation and Test in Europe (DATE) 2022</div>
+          </li>
+          <li>
+            <div class="t">ACE-SNN: Algorithm-Hardware Co-Design of Energy-Efficient and Low-Latency Deep Spiking Neural Networks for 3D Image Recognition</div>
+            <div class="a"><b>G. Datta</b>, S. Kundu, A. R. Jaiswal, P. A. Beerel</div>
+            <div class="v">Frontiers in Neuroscience, 2022</div>
+          </li>
+          <li>
+            <div class="t">Metastability in Superconducting Single Flux Quantum (SFQ) Logic</div>
+            <div class="a"><b>G. Datta</b>, Y. Lin, B. Zhang, P. A. Beerel</div>
+            <div class="v">IEEE Transactions on Circuits and Systems I: Regular Papers, 2021</div>
+          </li>
+        </ul>
+        <p class="pub-note">Patents: “Listener Animation,” US Patent 12,254,548 (2025); “Peripheral Circuits for Processing In-Pixel,” US Patent Application 18/545,859 (2024).</p>
+      </div>
+
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Datta Research Group, Case Western Reserve University</span>
+    <span><a href="mailto:gourav.datta@case.edu">gourav.datta@case.edu</a></span>
+  </div>
+</footer>
+</body>
+</html>
